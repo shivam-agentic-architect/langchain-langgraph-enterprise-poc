@@ -1,0 +1,39 @@
+# Environment secret files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Python Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+*.pyc
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node.js dependencies & builds
+node_modules/
+dist/
+build/
+.eslintcache
+
+# Logs & temp stores
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Playwright reports
+playwright-report/
+test-results/
+.playwright/
+
+# OS specific files
+.DS_Store
+Thumbs.db
